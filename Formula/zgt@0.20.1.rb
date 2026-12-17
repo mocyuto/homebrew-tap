@@ -1,26 +1,26 @@
 # frozen_string_literal: true
 
-class ZgtAT0140 < Formula
+class ZgtAT0201 < Formula
   desc 'Git Worktree helper CLI'
   homepage 'https://github.com/mocyuto/zgt'
-  version 'v0.14.0'
+  version 'v0.20.1'
   license 'MIT'
 
   if OS.mac?
     if Hardware::CPU.arm?
       url "https://github.com/mocyuto/zgt/releases/download/#{version}/zgt_darwin_arm64.tar.gz"
-      sha256 'f10235367a72a047219e51740b29654be8d114057a76dc06f4ad32b7f77e8096'
+      sha256 '5567d36f40671a8e658b12b34817f28384e1a17d5795f806276cdc71479568a9'
     else
       url "https://github.com/mocyuto/zgt/releases/download/#{version}/zgt_darwin_amd64.tar.gz"
-      sha256 'b8d13ff66a89261b37cbb44168de4628f2c5d999e90a598766e985ba09f36440'
+      sha256 '0ada33fd1eeb09b16f62001c3e52463dde5e8c2ac1d7a7eada9336fb6123aa1c'
     end
   elsif OS.linux?
     if Hardware::CPU.arm?
       url "https://github.com/mocyuto/zgt/releases/download/#{version}/zgt_linux_arm64.tar.gz"
-      sha256 'afa8a0449be0597d3ccaa0ff8a65ff65bdfe265cd2a202124a02ff98bff78421'
+      sha256 '0d31166f38ae290a008631dd926afe83e11324a3e23f8631e9140030a474bd07'
     else
       url "https://github.com/mocyuto/zgt/releases/download/#{version}/zgt_linux_amd64.tar.gz"
-      sha256 '7e2cc17c4cd437fafac15df3faa009c1674353aec5245dcf8d33e9cbbdb29ef2'
+      sha256 '40d40104b9fd30cb9f76672e3e63489085aaa67e6107a7b1523424a53eb193b4'
     end
   end
 
